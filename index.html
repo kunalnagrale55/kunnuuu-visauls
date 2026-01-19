@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags - Edit these for SEO optimization -->
+    <title>Kunal Nagrale - Professional Video Editor & Cinematographer | kunnuuu.visuals</title>
+    <meta name="description" content="Professional video editor and cinematographer specializing in cinematic visuals, reel editing, and freelance video services. Helping creators and brands grow with stunning edits.">
+    <meta name="keywords" content="video editor, reel editor, freelance video editor, cinematic video editor, video editing services, cinematographer">
+    <meta name="author" content="Kunal Nagrale">
+    <!-- Favicon - Replace with your own -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎥</text></svg>">
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        a {
+            color: #fff;
+            text-decoration: none;
+        }
+        button, input, textarea {
+            font-family: inherit;
+        }
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out;
+        }
+        /* Responsive Grid */
+        .grid {
+            display: grid;
+            gap: 20px;
+        }
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(135deg, #1a1a1a, #333);
+            text-align: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        #hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        #hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+        }
+        .btn {
+            background: #fff;
+            color: #000;
+            padding: 15px 30px;
+            border: none;
+            cursor: pointer;
+            margin: 0 10px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background: #ccc;
+        }
+        /* About Section */
+        #about {
+            background: #111;
+        }
+        #about .grid {
+            grid-template-columns: 1fr 1fr;
+        }
+        #about img {
+            width: 100%;
+            height: auto;
+        }
+        /* Portfolio Section */
+        #portfolio {
+            background: #222;
+        }
+        #portfolio .grid {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .video-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .video-item video, .video-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        .video-item:hover video, .video-item:hover img {
+            transform: scale(1.05);
+        }
+        .category {
+            margin-bottom: 40px;
+        }
+        /* Services Section */
+        #services {
+            background: #111;
+        }
+        #services .grid {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+        .service-card {
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        /* Testimonials Section */
+        #testimonials {
+            background: #222;
+        }
+        #testimonials .grid {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .testimonial-card {
+            background: #333;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        /* Contact Section */
+        #contact {
+            background: #111;
+        }
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            background: #333;
+            border: 1px solid #555;
+            color: #fff;
+        }
+        .social-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .social-links a {
+            margin: 0 10px;
+        }
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            #hero h1 {
+                font-size: 2rem;
+            }
+            #about .grid {
+                grid-template-columns: 1fr;
+            }
+            .btn {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation - Simple anchor links for one-page site -->
+    <nav style="position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.8); padding: 10px; z-index: 100;">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center;">
+            <a href="#hero" style="font-size: 1.5rem; font-weight: bold;">kunnuuu.visuals</a>
+            <div>
+                <a href="#about">About</a> |
+                <a href="#portfolio">Portfolio</a> |
+                <a href="#services">Services</a> |
+                <a href="#testimonials">Testimonials</a> |
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="fade-in">
+        <!-- Edit hero text here -->
+        <h1>Professional Video Editor & Cinematographer</h1>
+        <p>Helping creators & brands grow with cinematic visuals</p>
+        <div>
+            <button class="btn" onclick="document.getElementById('portfolio').scrollIntoView();">View Work</button>
+            <button class="btn" onclick="document.getElementById('contact').scrollIntoView();">Contact Me</button>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="fade-in">
+        <h2>About Me</h2>
+        <div class="grid">
+            <div>
+                <!-- Edit bio text here -->
+                <p>Hi, I'm Kunal Nagrale, a passionate video editor and cinematographer. With years of experience, I specialize in creating cinematic visuals that tell stories and captivate audiences. As both an editor and shooter, I bring a unique perspective to every project.</p>
+                <!-- Edit tools list here -->
+                <p><strong>Tools I Use:</strong> CapCut, Premiere Pro, After Effects, Camera Gear (e.g., Sony A7S, Canon EOS, etc.)</p>
+            </div>
+            <!-- Replace image here -->
+            <img src="https://via.placeholder.com/500x300/333/fff?text=Your+Photo" alt="Kunal Nagrale">
+        </div>
+    </section>
+
+    <!-- Portfolio / Work Showcase Section -->
+    <section id="portfolio" class="fade-in">
+        <h2>My Work</h2>
+        <!-- Reels Editing Category -->
+        <div class="category">
+            <h3>Reels Editing</h3>
+            <div class="grid">
+                <!-- Replace video src here -->
+                <div class="video-item"><video controls><source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4"><!-- Edit video URL --></video></div>
+                <div class="video-item"><video controls><source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4"><!-- Edit video URL --></video></div>
+                <!-- Add more video items as needed -->
+            </div>
+        </div>
+        <!-- Cinematic Videos Category -->
+        <div class="category">
+            <h3>Cinematic Videos</h3>
+            <div class="grid">
+                <!-- Replace video src here -->
+                <div class="video-item"><video controls><source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4"><!-- Edit video URL --></video></div>
+                <div class="video-item"><video controls><source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4"><!-- Edit video URL --></video></div>
+            </div>
+        </div>
+        <!-- YouTube Editing Category -->
+        <div class="category">
+            <h3>YouTube Editing</h3>
+            <div class="grid">
+                <!-- Replace video src here -->
+                <div class="video-item"><video controls><source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4"><!-- Edit video URL --></video></div>
+                <div class="video-item"><video controls><source src="https://sample-videos.com/zip/10/mp4/SampleVideo_1280x720_1mb.mp4" type="video/mp4"><!-- Edit video URL --></video></div>
+            </div>
+        </div>
+        <!-- Shoots / Events Category -->
+        <div class="category">
+            <h3>Shoots / Events</h3>
+            <div class="grid">
+                <!-- Replace image src here (or video) -->
+                <div class="video-item"><img src="https://via.placeholder.com/300x200/333/fff?text=Event+Photo" alt="Event"><!-- Edit image URL --></div>
+                <div class="video-item"><img src="https://via.placeholder.com/300x200/333/fff?text=Event+Photo" alt="Event"><!-- Edit image URL --></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="fade-in">
+        <h2>Services</h2>
+        <div class="grid">
+            <!-- Edit service descriptions here -->
+            <div class="service-card">
+                <h3>Video Editing</h3>
+                <p>Professional editing for any type of video content.</p>
+            </div>
+            <div class="service-card">
+                <h3>Reel Editing</h3>
+                <p>Engaging edits for social media reels.</p>
+            </div>
+            <div class="service-card">
+                <h3>Cinematic Shoots</h3>
+                <p>High-quality cinematography for your projects.</p>
+            </div>
+            <div class="service-card">
+                <h3>Color Grading</h3>
+                <p>Enhance your videos with professional color correction.</p>
+            </div>
+            <div class="service-card">
+                <h3>Social Media Content</h3>
+                <p>Create compelling content for platforms like Instagram and TikTok.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials Section -->
+    <section id="testimonials" class="fade-in">
+        <h2>Testimonials</h2>
+        <div class="grid">
+            <!-- Edit testimonial text here -->
+            <div class="testimonial-card">
+                <p>"Kunal delivered amazing edits that boosted our engagement!"</p>
+                <p>- Client Name</p>
+            </div>
+            <div class="testimonial-card">
+                <p>"Professional and creative – highly recommend!"</p>
+                <p>- Another Client</p>
+            </div>
+            <!-- Add more testimonials as needed -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="fade-in">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <div class="social-links">
+            <p>Email: <a href="mailto:kunalnagrale004@gmail.com">kunalnagrale004@gmail.com</a></p>
+            <a href="https://instagram.com/kunnuuu.visuals" target="_blank">Instagram: @kunnuuu.visuals</a>
+            <!-- Edit WhatsApp link here -->
+            <a href="https://wa.me/1234567890" target="_blank">WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 20px; background: #000;">
+        <p>&copy; 2023 Kunal Nagrale - kunnuuu.visuals. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple form handling - Replace with backend integration if needed
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            // In a real setup, send data to server here
+        });
+
+        // Fade-in on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        });
+        document.querySelectorAll('section').forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
